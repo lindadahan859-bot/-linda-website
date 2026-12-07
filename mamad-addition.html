@@ -43,9 +43,13 @@
     .mamad-reels iframe { display:block; width:100%; aspect-ratio:9 / 16; border:0; border-radius:12px; background:#f0ebe5; }
     .mamad-reels figcaption { margin-block-start:10px; }
     .mamad-reels a { color:#503c56; }
+    .mamad-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .mamad-gallery figure { margin:0; overflow:hidden; border-radius:14px; background:#f4eee6; }
+    .mamad-gallery img { width:100%; height:auto; }
+    .mamad-gallery figcaption { padding:10px 14px; }
     .mamad-form-link { display:inline-block; margin-inline-start:12px; padding-block:10px; color:#503c56; }
     @media (max-width:700px) {
-      .mamad-hero,.mamad-grid,.mamad-reels { grid-template-columns:1fr; }
+      .mamad-hero,.mamad-grid,.mamad-reels,.mamad-gallery { grid-template-columns:1fr; }
       .mamad-hero img { max-height:320px; }
     }
   </style>
@@ -79,6 +83,20 @@
     <section class="mamad-card">
       <h2>חדר שנעים להשתמש בו גם בשגרה</h2>
       <p>ההחלטה איפה למקם את הממ״ד משפיעה גם על המעבר בתוך הבית, על החזית ועל החיבור לגינה. כשמתכננים אותם יחד, התוספת יכולה לרענן את הבית כולו. בפנים אפשר לתכנן משרד ביתי נעים או חדר אירוח מעוצב, לפי השטח והאפשרויות של הבית.</p>
+    </section>
+
+    <section class="mamad-card">
+      <h2>משלב הבנייה למראה הגמור</h2>
+      <div class="mamad-gallery">
+        <figure>
+          <img src="mamad-construction-render.webp" width="1456" height="816" loading="lazy" alt="הדמיית חזית הבית ותוספת הממ״ד במהלך הבנייה">
+          <figcaption>הדמיה רעיונית · שלב הבנייה</figcaption>
+        </figure>
+        <figure>
+          <img src="mamad-finished-render.webp" width="1456" height="816" loading="lazy" alt="הדמיית גמר של הממ״ד כחלק מהבית, עם תאורת חוץ וגינה">
+          <figcaption>הדמיה רעיונית · החיבור לבית ולגינה</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="mamad-card">
