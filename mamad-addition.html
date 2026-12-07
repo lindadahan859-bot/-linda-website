@@ -50,6 +50,8 @@
     .mamad-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
     .mamad-gallery figure { margin:0; overflow:hidden; border-radius:14px; background:#f4eee6; }
     .mamad-gallery img { width:100%; height:auto; }
+    .mamad-interior-gallery img { aspect-ratio:8 / 7; object-fit:cover; }
+    .mamad-interior-gallery img[src="mamad-ensuite.webp"] { object-position:center 48%; }
     .mamad-gallery figcaption { padding:10px 14px; }
     .mamad-form-link { display:inline-block; margin-inline-start:12px; padding-block:10px; color:#503c56; }
     @media (max-width:700px) {
@@ -120,7 +122,7 @@
     <section class="mamad-card">
       <h2>חדר שנעים להשתמש בו גם בשגרה</h2>
       <p>ההחלטה איפה למקם את הממ״ד משפיעה גם על המעבר בתוך הבית, על החזית ועל החיבור לגינה. כשמתכננים אותם יחד, התוספת יכולה לרענן את הבית כולו. בפנים אפשר לתכנן משרד ביתי נעים או חדר אירוח מעוצב, לפי השטח והאפשרויות של הבית.</p>
-      <div class="mamad-gallery">
+      <div class="mamad-gallery mamad-interior-gallery">
         <figure>
           <img src="mamad-office-solid-door.webp" width="1232" height="928" loading="lazy" alt="מבט מפינת עבודה בגוני עץ כהה אל חדר רחצה צמוד ומואר">
           <figcaption>מבט מפינת העבודה אל חדר הרחצה הצמוד</figcaption>
