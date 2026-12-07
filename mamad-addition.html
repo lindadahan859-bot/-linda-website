@@ -10,7 +10,7 @@
   <meta property="og:title" content="תוספת ממ״ד לבית קיים | לינדה דהן">
   <meta property="og:description" content="תכנון, רישוי ועיצוב החיבור בין הממ״ד לבית ולגינה.">
   <meta property="og:url" content="https://www.lindaarch.com/mamad-addition.html">
-  <meta property="og:image" content="https://www.lindaarch.com/mamad-home-office-square.webp">
+  <meta property="og:image" content="https://www.lindaarch.com/mamad-home-office-wide-view.webp">
   <link rel="icon" href="favicon.png">
   <link rel="stylesheet" href="styles.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XSD3XG8TL"></script>
@@ -40,7 +40,7 @@
     .mamad-hero figure,.mamad-reels figure { margin:0; }
     .mamad-hero figure { display:flex; flex-direction:column; }
     .mamad-hero figure { align-self:center; }
-    .mamad-hero figure img { width:100%; height:auto; aspect-ratio:1; }
+    .mamad-hero figure img { width:100%; height:auto; aspect-ratio:816 / 1050; }
     #ldCurrentPageBar { display:none; }
     .mamad-hero figcaption { padding:8px 14px; font-size:.85rem; }
     .mamad-reels { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; max-width:720px; margin:auto; }
@@ -97,13 +97,13 @@
     <section class="mamad-hero" aria-labelledby="mamad-title">
       <div class="mamad-copy">
         <h1 id="mamad-title">תוספת ממ״ד לבית קיים</h1>
-        <p><strong>תכנון שרואה את כל הבית</strong></p>
+        <p><strong>סוויטת אירוח או חדר עבודה? תכנון ממ״ד שרואה את כל הבית.</strong></p>
         <p>מאז מלחמת ״חרבות ברזל״ משפחות רבות בוחנות איך להוסיף מרחב מוגן לבית הקיים. זו החלטה שמשפיעה גם על הדרך שבה נכנסים לבית, על החזית ועל הקשר לגינה.</p>
         <p>איפה נכון למקם את הממ״ד, מאיפה תיכנסו אליו ואיך הוא ישתלב בחזית ובגינה? אני בוחנת את האפשרויות לפני שמחליטים, כדי שהחדר החדש יתאים לבית ולדרך שבה אתם חיים בו.</p>
         <a class="mamad-button" href="#mamad-contact">דברו איתי על תוספת ממ״ד</a>
       </div>
       <figure>
-        <img src="mamad-home-office-square.webp" width="816" height="816" alt="פינת עבודה בממ״ד עם ספריית עץ, תאורה חמה וכיסא עור" fetchpriority="high">
+        <img src="mamad-home-office-wide-view.webp" width="816" height="1050" alt="פינת עבודה בממ״ד עם ספריית עץ, תאורה חמה, כיסא עור ושטיח" fetchpriority="high">
         <figcaption>ממ״ד בשגרה, פינת עבודה שנעים לשבת בה</figcaption>
       </figure>
     </section>
@@ -161,8 +161,11 @@
     Promise.all(['header', 'footer'].map(async (part) => {
       const response = await fetch(part + '.html');
       if (response.ok) document.getElementById('site-' + part).innerHTML = await response.text();
-    })).catch(console.error);
+    })).catch(console.error).finally(() => {
+      const script = document.createElement('script');
+      script.src = 'site-tools.js?v=menu-ready';
+      document.body.appendChild(script);
+    });
   </script>
-  <script src="site-tools.js" defer></script>
 </body>
 </html>
