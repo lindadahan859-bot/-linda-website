@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="he">
+<html lang="he" dir="rtl">
 <head>
+  <meta charset="UTF-8">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XSD3XG8TL"></script>
@@ -31,7 +32,7 @@
     src="https://www.facebook.com/tr?id=127944994281591&ev=PageView&noscript=1" alt="">
   </noscript>
 
-  <meta charset="UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>תקנות רישוי מקוצר והיתרי בנייה | לינדה דהן</title>
@@ -50,7 +51,7 @@
   <link rel="shortcut icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=261212">
 
   <style>
     .permit-page{max-width:1200px;margin:auto;padding:0 20px 44px;direction:rtl;}
@@ -123,6 +124,7 @@
 
     <section class="permit-section-box">
       <h2>מה זה רישוי מקוצר?</h2>
+      <p>מתכננים תוספת לבית? כדי שנתחיל משיחה ממוקדת, ספרו לי באיזה יישוב נמצא הבית, מה בנוי היום ומה תרצו להוסיף. אם יש בידיכם היתר קיים, כדאי להכין אותו לשיחה. <a class="ld-text" href="#contact">לבדיקת התאמה לפרויקט שלכם</a></p>
       <p>רישוי מקוצר הוא מסלול שמיועד לעבודות מסוימות שהחוק מאפשר לטפל בהן בדרך פשוטה ומהירה יותר מהיתר בנייה רגיל. זה יכול להתאים במקרים שבהם העבודה ברורה, מוגדרת, עומדת בהוראות התב"ע ואינה יוצרת שינוי מהותי או מורכב במבנה.</p>
       <p>הבדיקה נעשית בין היתר לפי <a href="https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%99%D7%94_%28%D7%94%D7%9C%D7%99%D7%9A_%D7%A8%D7%99%D7%A9%D7%95%D7%99_%D7%91%D7%93%D7%A8%D7%9A_%D7%9E%D7%A7%D7%95%D7%A6%D7%A8%D7%AA%29" target="_blank" rel="noopener">תקנות התכנון והבנייה - הליך רישוי בדרך מקוצרת</a>, יחד עם הוראות התב״ע, תיק המידע, ההיתר הקיים ועמדת הוועדה המקומית.</p>
       <p>אבל כאן בדיוק מתחיל הבלבול: <span class="permit-highlight">העובדה שעבודה נראית קטנה לא אומרת שהיא אוטומטית במסלול מקוצר</span>. לפעמים שינוי קטן במילים הוא שינוי גדול מבחינת רישוי.</p>
@@ -235,12 +237,11 @@
   <div id="site-footer"></div>
 
   <script>
-    async function loadIncludes(){try{const headerResponse=await fetch("header.html");document.getElementById("site-header").innerHTML=await headerResponse.text();const footerResponse=await fetch("footer.html");document.getElementById("site-footer").innerHTML=await footerResponse.text();if(typeof setupHeaderMenu==="function"){setupHeaderMenu();}}catch(error){console.error("Error loading includes:",error);}}
+    async function loadIncludes(){try{const headerResponse=await fetch("header.html?v=261212");document.getElementById("site-header").innerHTML=await headerResponse.text();const footerResponse=await fetch("footer.html?v=261212");document.getElementById("site-footer").innerHTML=await footerResponse.text();if(typeof setupHeaderMenu==="function"){setupHeaderMenu();}}catch(error){console.error("Error loading includes:",error);}}
     loadIncludes();
     const form=document.getElementById("permitForm");const formStatus=document.getElementById("formStatus");const submitButton=document.getElementById("submitBtn");let permitFormStarted=false;
-    if(form){form.querySelectorAll("input, textarea").forEach((el)=>{el.addEventListener("focus",()=>{if(!permitFormStarted){permitFormStarted=true;if(typeof gtag==="function"){gtag("event","permit_form_start",{event_category:"Short Permit Page",event_label:"User started permit form"});}if(typeof fbq==="function"){fbq("trackCustom","PermitFormStart");}}});});form.addEventListener("submit",async function(e){e.preventDefault();submitButton.disabled=true;submitButton.textContent="שולח...";try{const data=new FormData(form);const response=await fetch(form.action,{method:"POST",body:data,headers:{Accept:"application/json"}});if(response.ok){form.reset();formStatus.className="permit-small-note permit-success-message";formStatus.textContent="הבקשה התקבלה בהצלחה. אחזור אליכם בהקדם.";if(typeof gtag==="function"){gtag("event","permit_form_submit",{event_category:"Short Permit Page",event_label:"Permit form submitted"});}if(typeof fbq==="function"){fbq("trackCustom","PermitFormSubmit");fbq("track","Lead");}}else{throw new Error();}}catch(error){formStatus.className="permit-small-note permit-error-message";formStatus.textContent="אירעה תקלה. אפשר לנסות שוב או לפנות אליי ישירות ב-WhatsApp.";}finally{submitButton.disabled=false;submitButton.textContent="שליחה";}});}
-    document.querySelectorAll('a[href*="wa.me"]').forEach((link)=>{link.addEventListener("click",()=>{if(typeof gtag==="function"){gtag("event","whatsapp_click_permit",{event_category:"Short Permit Page",event_label:link.href});}if(typeof fbq==="function"){fbq("track","Contact",{method:"whatsapp"});}});});
+    if(form){form.querySelectorAll("input, textarea").forEach((el)=>{el.addEventListener("focus",()=>{if(!permitFormStarted){permitFormStarted=true;if(typeof gtag==="function"){gtag("event","permit_form_start",{event_category:"Short Permit Page",event_label:"User started permit form"});}if(typeof fbq==="function"){fbq("trackCustom","PermitFormStart");}}});});}
   </script>
-  <script src="site-tools.js"></script>
+  <script src="site-tools.js?v=261212"></script>
 </body>
 </html>

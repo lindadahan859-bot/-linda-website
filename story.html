@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="he">
+<html lang="he" dir="rtl">
 <head>
+  <meta charset="UTF-8">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XSD3XG8TL"></script>
@@ -31,13 +32,14 @@
     src="https://www.facebook.com/tr?id=127944994281591&ev=PageView&noscript=1" alt="">
   </noscript>
 
-  <meta charset="UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>הסיפור שלי | לינדה דהן</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="shortcut icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=261212">
+  <link rel="canonical" href="https://www.lindaarch.com/story.html">
 </head>
 <body><a class="skip-link" href="#main-content">דילוג לתוכן הראשי</a>
 
@@ -174,26 +176,13 @@
   <script>
     async function loadIncludes() {
       try {
-        const headerResponse = await fetch("header.html");
+        const headerResponse = await fetch("header.html?v=261212");
         document.getElementById("site-header").innerHTML = await headerResponse.text();
 
-        const footerResponse = await fetch("footer.html");
+        const footerResponse = await fetch("footer.html?v=261212");
         document.getElementById("site-footer").innerHTML = await footerResponse.text();
 
-        document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
-          link.addEventListener("click", () => {
-            if (typeof gtag === "function") {
-              gtag("event", "whatsapp_click_story", {
-                event_category: "Story Page",
-                event_label: link.href
-              });
-            }
-
-            if (typeof fbq === "function") {
-              fbq("track", "Contact", { method: "whatsapp" });
-            }
-          });
-        });
+        
       } catch (error) {
         console.error("Error loading includes:", error);
       }
@@ -202,7 +191,7 @@
     loadIncludes();
   </script>
 
-  <script src="site-tools.js"></script>
+  <script src="site-tools.js?v=261212"></script>
 
 </body>
 </html>

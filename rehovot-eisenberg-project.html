@@ -11,8 +11,10 @@
 <link rel="shortcut icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 
-<link rel="stylesheet" href="styles.css">  <style>
+<link rel="stylesheet" href="styles.css?v=261212">  <style>
     body{font-family:'Heebo',sans-serif;background:#f7f7f5;color:#222;margin:0;direction:rtl}.project-hero{min-height:62vh;background:url('rehovot-main.jpg') center/cover no-repeat;display:flex;align-items:flex-end;position:relative;color:#fff}.project-hero:before{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),rgba(0,0,0,.14))}.project-hero-text{position:relative;padding:44px 24px;max-width:980px}.project-hero h1{font-size:48px;margin:0 0 10px;color:#fff}.project-hero p{font-size:22px;margin:0;color:#fff}.project-wrap{max-width:1120px;margin:auto;padding:34px 20px 70px}.project-card{background:#fff;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:30px;margin:0 0 28px}.project-card h2{font-size:32px;margin:0 0 14px}.project-card p{font-size:18px;line-height:1.85}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery a{display:block;cursor:zoom-in;text-decoration:none}.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.08);transition:transform .25s ease,box-shadow .25s ease}.gallery a:hover img{transform:scale(1.015);box-shadow:0 12px 32px rgba(0,0,0,.14)}.gallery img.tall{aspect-ratio:2/3}.gallery a.wide{grid-column:span 2}.gallery img.wide{aspect-ratio:2/1}.project-actions{display:flex;gap:14px;flex-wrap:wrap}.project-actions a{display:inline-block;border:1px solid #111;border-radius:999px;padding:12px 22px;text-decoration:none;color:#111;font-weight:600}.project-actions a.primary{background:#111;color:#fff}.image-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:9999;padding:20px;box-sizing:border-box;overflow:hidden}.image-lightbox.open{display:flex}.image-lightbox img{max-width:92vw;max-height:84vh;border-radius:14px;display:block;object-fit:contain;box-shadow:none}.image-lightbox button{position:absolute;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:none}.image-lightbox .lightbox-close{top:18px;right:22px;font-size:28px}.image-lightbox .lightbox-arrow{top:50%;transform:translateY(-50%);font-size:26px}.image-lightbox .lightbox-prev{right:18px}.image-lightbox .lightbox-next{left:18px}.image-lightbox .lightbox-counter{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:400}@media(max-width:900px){.project-hero{min-height:52vh}.project-hero h1{font-size:34px}.project-hero p{font-size:19px}.project-card{padding:22px}.gallery{grid-template-columns:1fr}.gallery a.wide{grid-column:span 1}.gallery img.wide{aspect-ratio:4/3}}
+  #image-lightbox{z-index:2147483646}
+    @media(max-width:800px){.project-hero{background-image:url('rehovot-main-820.webp')}}
   </style>
 </head>
 <body><a class="skip-link" href="#main-content">דילוג לתוכן הראשי</a>
@@ -37,11 +39,11 @@
     <section class="project-card">
       <h2>לפני השינוי</h2>
       <div class="gallery">
-        <a href="rehovot-before-5.jpg" class="wide" data-lightbox><img src="rehovot-before-5.jpg" class="wide" alt="החלל לפני השינוי"></a>
-        <a href="rehovot-before-1.jpg" data-lightbox><img src="rehovot-before-1.jpg" class="tall" alt="לפני התהליך"></a>
-        <a href="rehovot-before-2.jpg" data-lightbox><img src="rehovot-before-2.jpg" alt="המרפסת לפני השינוי"></a>
-        <a href="rehovot-before-3.jpg" data-lightbox><img src="rehovot-before-3.jpg" alt="פינה נוספת לפני התכנון"></a>
-        <a href="rehovot-bathroom-before.jpg" data-lightbox><img src="rehovot-bathroom-before.jpg" alt="חדר הרחצה לפני השיפוץ"></a>
+        <a href="rehovot-before-5.jpg" class="wide" data-lightbox><img loading="lazy" decoding="async" src="rehovot-before-5.jpg" class="wide" alt="החלל לפני השינוי"></a>
+        <a href="rehovot-before-1.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-before-1.jpg" class="tall" alt="לפני התהליך"></a>
+        <a href="rehovot-before-2.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-before-2.jpg" alt="המרפסת לפני השינוי"></a>
+        <a href="rehovot-before-3.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-before-3.jpg" alt="פינה נוספת לפני התכנון"></a>
+        <a href="rehovot-bathroom-before.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-bathroom-before.jpg" alt="חדר הרחצה לפני השיפוץ"></a>
       </div>
     </section>
 
@@ -49,8 +51,8 @@
       <h2>מאחורי הקלעים</h2>
       <p>מאחורי כל תמונה יפה יש תהליך: מדידות, החלטות, עבודה בשטח ורגעים שבהם הכול עדיין פתוח.</p>
       <div class="gallery">
-        <a href="rehovot-process-1.jpg" data-lightbox><img src="rehovot-process-1.jpg" alt="שלב העבודה והריצוף"></a>
-        <a href="rehovot-linda-3.jpg" data-lightbox><img src="rehovot-linda-3.jpg" alt="לינדה דהן במהלך התהליך"></a>
+        <a href="rehovot-process-1.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-process-1.jpg" alt="שלב העבודה והריצוף"></a>
+        <a href="rehovot-linda-3.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-linda-3.jpg" alt="לינדה דהן במהלך התהליך"></a>
       </div>
     </section>
 
@@ -64,26 +66,26 @@
       <h2>החלל לאחר התכנון</h2>
       <p>השפה החדשה של הבית כוללת ספרייה ושולחן עבודה כחלק מהחלל המרכזי, תאורה בכמה מצבים, אומנות שמשתלבת בקירות וחלל שמרגיש שלם יותר.</p>
       <div class="gallery">
-        <a href="rehovot-main.jpg" class="wide" data-lightbox><img src="rehovot-main.jpg" class="wide" alt="המבט המרכזי על הדירה"></a>
-        <a href="rehovot-home-office-art-desk-01.jpg" data-lightbox><img src="rehovot-home-office-art-desk-01.jpg" alt="פינת עבודה עם שולחן ואומנות"></a>
-        <a href="rehovot-living-3.jpg" data-lightbox><img src="rehovot-living-3.jpg" alt="חלל המגורים לאחר התכנון"></a>
-        <a href="rehovot-detail-7.jpg" data-lightbox><img src="rehovot-detail-7.jpg" class="tall" alt="פרט טיפוגרפי ואמנות בחלל"></a>
-        <a href="rehovot-detail-6.jpg" data-lightbox><img src="rehovot-detail-6.jpg" class="tall" alt="פרטי נגרות ופתחים"></a>
-        <a href="rehovot-detail-3.jpg" data-lightbox><img src="rehovot-detail-3.jpg" class="tall" alt="פרט ליד הקמין"></a>
-        <a href="rehovot-detail-4.jpg" data-lightbox><img src="rehovot-detail-4.jpg" alt="פרט חומריות"></a>
-        <a href="rehovot-detail-1.jpg" data-lightbox><img src="rehovot-detail-1.jpg" alt="פרט עיצובי בכניסה"></a>
-        <a href="rehovot-linda-2.jpg" data-lightbox><img src="rehovot-linda-2.jpg" alt="לינדה דהן בחדר הרחצה הירוק"></a>
-        <a href="rehovot-detail-5.jpg" data-lightbox><img src="rehovot-detail-5.jpg" alt="פרט נגרות ירוקה ומשטח בחדר הרחצה"></a>
-        <a href="rehovot-bathroom-green-vanity-01.jpg" data-lightbox><img src="rehovot-bathroom-green-vanity-01.jpg" class="tall" alt="חדר רחצה ירוק עם ארון כיור"></a>
-        <a href="rehovot-bathroom-2.jpg" data-lightbox><img src="rehovot-bathroom-2.jpg" class="tall" alt="ארון ירוק ומשטח אבן בחדר הרחצה"></a>
-        <a href="rehovot-bathroom-1.jpg" data-lightbox><img src="rehovot-bathroom-1.jpg" alt="חדר רחצה נוסף לאחר התכנון"></a>
-        <a href="rehovot-bathroom-0.jpg" data-lightbox><img src="rehovot-bathroom-0.jpg" alt="חדר רחצה נוסף לאחר התכנון"></a>
-        <a href="rehovot-balcony-1.jpg" data-lightbox><img src="rehovot-balcony-1.jpg" alt="המרפסת בעיצוב החדש"></a>
-        <a href="rehovot-detail-2.jpg" data-lightbox><img src="rehovot-detail-2.jpg" alt="פרט משלים בחלל"></a>
-        <a href="rehovot-balcony-2.jpg" data-lightbox><img src="rehovot-balcony-2.jpg" alt="המרפסת בלילה"></a>
-        <a href="rehovot-balcony-3.jpg" data-lightbox><img src="rehovot-balcony-3.jpg" alt="מבט נוסף על המרפסת"></a>
-        <a href="rehovot-balcony-4.jpg" class="wide" data-lightbox><img src="rehovot-balcony-4.jpg" class="wide" alt="המרפסת בשעת ערב"></a>
-        <a href="rehovot-linda-1.jpg" class="wide" data-lightbox><img src="rehovot-linda-1.jpg" class="wide" alt="אומנות כחלק מהתכנון"></a>
+        <a href="rehovot-main.jpg" class="wide" data-lightbox><img loading="lazy" decoding="async" src="rehovot-main.jpg" class="wide" alt="המבט המרכזי על הדירה"></a>
+        <a href="rehovot-home-office-art-desk-01.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-home-office-art-desk-01.jpg" alt="פינת עבודה עם שולחן ואומנות"></a>
+        <a href="rehovot-living-3.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-living-3.jpg" alt="חלל המגורים לאחר התכנון"></a>
+        <a href="rehovot-detail-7.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-7.jpg" class="tall" alt="פרט טיפוגרפי ואמנות בחלל"></a>
+        <a href="rehovot-detail-6.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-6.jpg" class="tall" alt="פרטי נגרות ופתחים"></a>
+        <a href="rehovot-detail-3.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-3.jpg" class="tall" alt="פרט ליד הקמין"></a>
+        <a href="rehovot-detail-4.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-4.jpg" alt="פרט חומריות"></a>
+        <a href="rehovot-detail-1.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-1.jpg" alt="פרט עיצובי בכניסה"></a>
+        <a href="rehovot-linda-2.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-linda-2.jpg" alt="לינדה דהן בחדר הרחצה הירוק"></a>
+        <a href="rehovot-detail-5.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-5.jpg" alt="פרט נגרות ירוקה ומשטח בחדר הרחצה"></a>
+        <a href="rehovot-bathroom-green-vanity-01.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-bathroom-green-vanity-01.jpg" class="tall" alt="חדר רחצה ירוק עם ארון כיור"></a>
+        <a href="rehovot-bathroom-2.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-bathroom-2.jpg" class="tall" alt="ארון ירוק ומשטח אבן בחדר הרחצה"></a>
+        <a href="rehovot-bathroom-1.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-bathroom-1.jpg" alt="חדר רחצה נוסף לאחר התכנון"></a>
+        <a href="rehovot-bathroom-0.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-bathroom-0.jpg" alt="חדר רחצה נוסף לאחר התכנון"></a>
+        <a href="rehovot-balcony-1.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-balcony-1.jpg" alt="המרפסת בעיצוב החדש"></a>
+        <a href="rehovot-detail-2.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-detail-2.jpg" alt="פרט משלים בחלל"></a>
+        <a href="rehovot-balcony-2.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-balcony-2.jpg" alt="המרפסת בלילה"></a>
+        <a href="rehovot-balcony-3.jpg" data-lightbox><img loading="lazy" decoding="async" src="rehovot-balcony-3.jpg" alt="מבט נוסף על המרפסת"></a>
+        <a href="rehovot-balcony-4.jpg" class="wide" data-lightbox><img loading="lazy" decoding="async" src="rehovot-balcony-4.jpg" class="wide" alt="המרפסת בשעת ערב"></a>
+        <a href="rehovot-linda-1.jpg" class="wide" data-lightbox><img loading="lazy" decoding="async" src="rehovot-linda-1.jpg" class="wide" alt="אומנות כחלק מהתכנון"></a>
       </div>
     </section>
 
@@ -102,24 +104,25 @@
       <p>האומנות אינה תוספת בסוף. היא חלק מהתכנון ומהשפה של הבית.</p>
       <div class="project-actions">
         <a class="primary" href="https://wa.me/972507555667" target="_blank" rel="noopener">דברו איתי ב-WhatsApp</a>
+        <a href="interior-design-rehovot.html">לעוד פרויקטים ברחובות</a>
         <a href="office-design-science-park.html">לעיצוב משרדים בפארק המדע וברחובות</a>
         <a href="index.html#projects">חזרה לפרויקטים</a>
       </div>
     </section>
   </main>
 
-  <div class="image-lightbox" id="image-lightbox" aria-hidden="true">
+  <div class="image-lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="תמונות הדירה" aria-hidden="true">
     <button type="button" class="lightbox-close" aria-label="סגירת תמונה">×</button>
-    <button type="button" class="lightbox-arrow lightbox-prev" aria-label="תמונה קודמת">‹</button>
+    <button type="button" class="lightbox-arrow lightbox-prev" aria-label="תמונה קודמת">›</button>
     <img src="" alt="">
-    <button type="button" class="lightbox-arrow lightbox-next" aria-label="תמונה הבאה">›</button>
+    <button type="button" class="lightbox-arrow lightbox-next" aria-label="תמונה הבאה">‹</button>
     <div class="lightbox-counter" aria-live="polite"></div>
   </div>
 
   <div id="site-footer"></div>
 
   <script>
-    async function loadIncludes(){try{document.getElementById('site-header').innerHTML=await (await fetch('header.html')).text();document.getElementById('site-footer').innerHTML=await (await fetch('footer.html')).text();}catch(e){console.error(e)}}loadIncludes();
+    async function loadIncludes(){try{document.getElementById('site-header').innerHTML=await (await fetch('header.html?v=261212')).text();document.getElementById('site-footer').innerHTML=await (await fetch('footer.html?v=261212')).text();}catch(e){console.error(e)}}loadIncludes();
   </script>
   <script>
     const lightbox=document.getElementById('image-lightbox');
@@ -136,8 +139,10 @@
       lightboxImage.alt=img?img.alt:'';
       counter.textContent=(currentIndex+1)+' / '+links.length;
     };
-    const openLightbox=index=>{showImage(index);lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';};
-    const closeLightbox=()=>{lightbox.classList.remove('open');lightbox.setAttribute('aria-hidden','true');lightboxImage.src='';lightboxImage.alt='';document.body.style.overflow='';};
+    const controls=[...lightbox.querySelectorAll('button')];
+    let trigger;
+    const openLightbox=index=>{trigger=links[index]; showImage(index);lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';controls[0].focus({preventScroll:true});};
+    const closeLightbox=()=>{lightbox.classList.remove('open');lightbox.setAttribute('aria-hidden','true');lightboxImage.removeAttribute('src');lightboxImage.alt='';document.body.style.overflow='';trigger?.focus({preventScroll:true});};
     const nextImage=()=>showImage(currentIndex+1);
     const prevImage=()=>showImage(currentIndex-1);
     links.forEach((link,index)=>{link.addEventListener('click',event=>{event.preventDefault();openLightbox(index);});});
@@ -145,10 +150,14 @@
     lightbox.querySelector('.lightbox-next').addEventListener('click',event=>{event.stopPropagation();nextImage();});
     lightbox.querySelector('.lightbox-prev').addEventListener('click',event=>{event.stopPropagation();prevImage();});
     lightbox.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
-    document.addEventListener('keydown',event=>{if(!lightbox.classList.contains('open'))return;if(event.key==='Escape')closeLightbox();if(event.key==='ArrowLeft')nextImage();if(event.key==='ArrowRight')prevImage();});
+    document.addEventListener('keydown',event=>{if(!lightbox.classList.contains('open'))return;if(event.key==='Tab'){
+        event.preventDefault();
+        controls[(controls.indexOf(document.activeElement)+(event.shiftKey?-1:1)+controls.length)%controls.length].focus();return;
+      }
+      if(event.key==='Escape')closeLightbox();if(event.key==='ArrowLeft')nextImage();if(event.key==='ArrowRight')prevImage();});
     lightbox.addEventListener('touchstart',event=>{touchStartX=event.changedTouches[0].clientX;},{passive:true});
     lightbox.addEventListener('touchend',event=>{const diff=event.changedTouches[0].clientX-touchStartX;if(Math.abs(diff)>50){diff<0?nextImage():prevImage();}},{passive:true});
   </script>
-  <script src="site-tools.js"></script>
+  <script src="site-tools.js?v=261212"></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="he">
+<html lang="he" dir="rtl">
 <head>
+  <meta charset="UTF-8">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XSD3XG8TL"></script>
@@ -31,13 +32,13 @@
     src="https://www.facebook.com/tr?id=127944994281591&ev=PageView&noscript=1" alt="">
   </noscript>
 
-  <meta charset="UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>תהליך העבודה | לינדה דהן</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="shortcut icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=261212">
 
   <style>
     .process-page{
@@ -350,6 +351,7 @@
       }
     }
   </style>
+  <link rel="canonical" href="https://www.lindaarch.com/process.html">
 </head>
 <body><a class="skip-link" href="#main-content">דילוג לתוכן הראשי</a>
 
@@ -546,10 +548,10 @@
   <script>
     async function loadIncludes() {
       try {
-        const headerResponse = await fetch("header.html");
+        const headerResponse = await fetch("header.html?v=261212");
         document.getElementById("site-header").innerHTML = await headerResponse.text();
 
-        const footerResponse = await fetch("footer.html");
+        const footerResponse = await fetch("footer.html?v=261212");
         document.getElementById("site-footer").innerHTML = await footerResponse.text();
 
         if (typeof setupHeaderMenu === "function") {
@@ -587,93 +589,10 @@
         });
       });
 
-      form.addEventListener("submit", async function(e) {
-        e.preventDefault();
-
-        submitButton.disabled = true;
-        submitButton.textContent = "שולח...";
-
-        try {
-          const data = new FormData(form);
-
-          const honeypotValue = (data.get("_honey") || "").toString().trim();
-          const nameValue = (data.get("name") || "").toString().toLowerCase();
-          const emailValue = (data.get("email") || "").toString().toLowerCase();
-          const messageValue = (data.get("message") || "").toString().toLowerCase();
-          const feelingValue = (data.get("feeling") || "").toString().toLowerCase();
-          const phoneValue = (data.get("phone") || "").toString();
-          const phoneDigits = phoneValue.replace(/\D/g, "");
-          const combinedText = [nameValue, emailValue, messageValue, feelingValue].join(" ");
-
-          const spamWords = [
-            "sex", "porn", "casino", "crypto", "viagra", "loan", "girl", "girlfriend", "escort",
-            "http", "https", "www", ".com", ".org", ".net", ".ru", ".xyz", "graph.org"
-          ];
-
-          const hasSpam =
-            honeypotValue !== "" ||
-            spamWords.some((word) => combinedText.includes(word)) ||
-            phoneDigits.length < 9 ||
-            phoneDigits.length > 12;
-
-          if (hasSpam) {
-            formStatus.className = "process-small-note process-error-message";
-            formStatus.textContent = "נראה שהפרטים לא תקינים. אפשר לפנות אליי ישירות ב-WhatsApp.";
-            return;
-          }
-
-          const response = await fetch(form.action, {
-            method: "POST",
-            body: data,
-            headers: { Accept: "application/json" }
-          });
-
-          if (response.ok) {
-            form.reset();
-            formStatus.className = "process-small-note process-success-message";
-            formStatus.textContent = "הבקשה התקבלה בהצלחה. אחזור אליכם בהקדם.";
-
-            if (typeof gtag === "function") {
-              gtag("event", "process_form_submit", {
-                event_category: "Process Page",
-                event_label: "Process form submitted"
-              });
-            }
-
-            if (typeof fbq === "function") {
-              fbq("trackCustom", "ProcessFormSubmit");
-              fbq("track", "Lead");
-            }
-          } else {
-            throw new Error();
-          }
-        } catch (error) {
-          formStatus.className = "process-small-note process-error-message";
-          formStatus.textContent = "אירעה תקלה. אפשר לנסות שוב או לפנות אליי ישירות ב-WhatsApp.";
-        } finally {
-          submitButton.disabled = false;
-          submitButton.textContent = "שליחה";
-        }
-      });
-    }
-
-    document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
-      link.addEventListener("click", () => {
-        if (typeof gtag === "function") {
-          gtag("event", "whatsapp_click_process", {
-            event_category: "Process Page",
-            event_label: link.href
-          });
-        }
-
-        if (typeof fbq === "function") {
-          fbq("track", "Contact", { method: "whatsapp" });
-        }
-      });
-    });
+      }
   </script>
 
-  <script src="site-tools.js"></script>
+  <script src="site-tools.js?v=261212"></script>
 
 </body>
 </html>

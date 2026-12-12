@@ -1,25 +1,4 @@
 (function () {
-  const welcome = document.getElementById('lindaPopup');
-  if (welcome && typeof welcome.showModal === 'function') {
-    const closeButton = welcome.querySelector('button');
-    closeButton.addEventListener('click', () => welcome.close());
-    welcome.addEventListener('close', () => {
-      try { localStorage.setItem('lindaPopupShown', 'true'); } catch {}
-      if (document.activeElement === document.body) {
-        document.querySelector('.skip-link').focus();
-      }
-    });
-    window.addEventListener('load', () => {
-      let alreadyShown = false;
-      try { alreadyShown = localStorage.getItem('lindaPopupShown') === 'true'; } catch {}
-      if (!alreadyShown) {
-        window.setTimeout(() => {
-          if (document.activeElement === document.body) welcome.showModal();
-        }, 2000);
-      }
-    }, { once: true });
-  }
-
   const slider = document.querySelector('.testimonials-slider');
   if (!slider) return;
   const track = slider.querySelector('.testimonial-track');

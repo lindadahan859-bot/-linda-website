@@ -41,7 +41,7 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="shortcut icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=261212">
 
   <style>
     body{
@@ -438,16 +438,13 @@
     muted
     loop
     playsinline
-    preload="auto"
+    preload="none"
    poster="Y-enter5.jpg" aria-hidden="true">
     <source
       src="moshavim-nahalot-hero.mp4"
       type="video/mp4"
     >
-    <source
-      src="moshavim-nahalot-hero.mov"
-      type="video/quicktime"
-    >
+    
   </video>
 
   <div class="nahalot-hero-content">
@@ -470,6 +467,7 @@
 <main id="main-content" tabindex="-1" class="nahalot-wrap">
 
 
+<nav class="ld-links" aria-label="תכנון לפי הצורך"><a href="third-house-nahala.html">בית שלישי בנחלה</a><a href="plach-moshavim.html">פעילות לא חקלאית</a><a href="nahala-planning-before-permit.html">בדיקות לקראת היתר</a></nav>
 <section class="nahalot-card">
 
   <h2>הסדרת מבנים בנחלה לפני הרחבה או בניית בית נוסף</h2>
@@ -1606,12 +1604,12 @@ async function loadIncludes(){
 
     document.getElementById("site-header").innerHTML =
       await(
-        await fetch("header.html")
+        await fetch("header.html?v=261212")
       ).text();
 
     document.getElementById("site-footer").innerHTML =
       await(
-        await fetch("footer.html")
+        await fetch("footer.html?v=261212")
       ).text();
 
   }catch(e){
@@ -1658,7 +1656,7 @@ loadIncludes();
 </script>
 
 
-<script src="site-tools.js"></script>
+<script src="site-tools.js?v=261212"></script>
 
 </body>
 </html>

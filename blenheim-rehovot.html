@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
+  <meta charset="UTF-8">
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XSD3XG8TL"></script>
   <script>
@@ -29,7 +30,7 @@
     <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=127944994281591&ev=PageView&noscript=1" alt="">
   </noscript>
 
-  <meta charset="UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>להרגיש כמו בארמון | עיצוב דירה ברחובות בהשראת Blenheim Palace | לינדה דהן</title>
@@ -54,7 +55,7 @@
   <link rel="icon" type="image/png" href="favicon.png">
 <link rel="shortcut icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=261212">
 
   <script type="application/ld+json">
   {
@@ -239,10 +240,10 @@
   <script>
     async function loadIncludes() {
       try {
-        const headerResponse = await fetch("header.html");
+        const headerResponse = await fetch("header.html?v=261212");
         document.getElementById("site-header").innerHTML = await headerResponse.text();
 
-        const footerResponse = await fetch("footer.html");
+        const footerResponse = await fetch("footer.html?v=261212");
         document.getElementById("site-footer").innerHTML = await footerResponse.text();
 
         if (typeof setupHeaderMenu === "function") {
@@ -346,20 +347,7 @@
       }
     }, { passive: true });
 
-    document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
-      link.addEventListener("click", () => {
-        if (typeof gtag === "function") {
-          gtag("event", "whatsapp_click", {
-            event_category: "Contact",
-            event_label: link.href
-          });
-        }
-        if (typeof fbq === "function") {
-          fbq('trackCustom', 'WhatsAppClick');
-          fbq('track', 'Contact', { method: 'whatsapp' });
-        }
-      });
-    });
+    
 
     document.querySelectorAll('a[href*="facebook.com/reel"], iframe[src*="facebook.com/plugins/video"]').forEach((item) => {
       item.addEventListener("click", () => {
@@ -394,7 +382,7 @@
     }, 60000);
   </script>
 
-  <script src="cookies.js"></script>
-  <script src="site-tools.js"></script>
+  
+  <script src="site-tools.js?v=261212"></script>
 </body>
 </html>
