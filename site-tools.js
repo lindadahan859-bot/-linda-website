@@ -351,13 +351,26 @@ document.addEventListener('DOMContentLoaded', function () {
       if (video.paused) video.play().catch(updateButton);
       else video.pause();
     });
-    reducedMotion.addEventListener('change', function (event) {
-      if (event.matches) video.pause();
-    });
+    const onMotionChange = function (event) {
+      if (event.matches) {
+        video.autoplay = false;
+        video.pause();
+      }
+    };
+    if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', onMotionChange);
+    else if (reducedMotion.addListener) reducedMotion.addListener(onMotionChange);
     updateButton();
     button.hidden = false;
     const connection=navigator.connection;
     const conserve=connection && (connection.saveData || /2g/.test(connection.effectiveType));
-    if (!reducedMotion.matches && !conserve && !matchMedia('(max-width: 768px)').matches) video.play().catch(updateButton);
+    const isHomeVideo = video.id === 'homeHeroVideo';
+    if (isHomeVideo) {
+      video.muted = true;
+      video.playsInline = true;
+      video.autoplay = !reducedMotion.matches && !conserve;
+    }
+    if (!reducedMotion.matches && !conserve && (isHomeVideo || !matchMedia('(max-width: 768px)').matches)) {
+      video.play().catch(updateButton);
+    }
   });
 });
