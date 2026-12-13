@@ -319,6 +319,18 @@ function initializeSiteTools(){
 
     var panel=document.createElement('div');panel.id='ld-a11y-panel';panel.className='ld-a11y-panel';panel.hidden=true;panel.setAttribute('role','dialog');panel.setAttribute('aria-label','אפשרויות נגישות');panel.innerHTML='<div class="ld-a11y-title"><span>אפשרויות נגישות</span><button class="ld-a11y-close" type="button" aria-label="סגירה">×</button></div><div class="ld-a11y-actions"><button type="button" data-a11y="large">הגדלת טקסט</button><button type="button" data-a11y="contrast">ניגודיות</button><button type="button" data-a11y="grayscale">גווני אפור</button><button type="button" data-a11y="links">הדגשת קישורים</button><button type="button" data-a11y="reset" style="grid-column:1/-1">איפוס</button></div>';document.body.appendChild(panel);
 
+    // Put playback controls in the accessibility menu, leaving the home video unobstructed.
+    const homeVideo = document.getElementById('homeHeroVideo');
+    if (homeVideo && !document.querySelector('[data-background-video="homeHeroVideo"]')) {
+      const motion = document.createElement('button');
+      motion.type = 'button';
+      motion.dataset.backgroundVideo = homeVideo.id;
+      motion.style.gridColumn = '1 / -1';
+      motion.hidden = true;
+      panel.querySelector('.ld-a11y-actions').prepend(motion);
+      panel.style.maxHeight = 'calc(100dvh - 150px)';
+      panel.style.overflowY = 'auto';
+    }
     var a11yMap={large:'ld-a11y-large',contrast:'ld-a11y-contrast',grayscale:'ld-a11y-grayscale',links:'ld-a11y-links'};
     function syncA11y(){Object.keys(a11yMap).forEach(function(key){var on=document.documentElement.classList.contains(a11yMap[key]);var btn=panel.querySelector('[data-a11y="'+key+'"]');if(btn)btn.setAttribute('aria-pressed',on?'true':'false');});}
     function saveA11y(){var active=[];Object.keys(a11yMap).forEach(function(key){if(document.documentElement.classList.contains(a11yMap[key]))active.push(key);});try{localStorage.setItem('ldA11y',active.join(','));}catch(err){}}
